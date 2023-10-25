@@ -1,2 +1,4 @@
 .DS_Store
 12MegaBlog/.env
+config.bat
+node_modules
